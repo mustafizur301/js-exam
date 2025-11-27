@@ -1,0 +1,38 @@
+/* 1. Main Background Gradient (THE CORE LOOK) */
+.minimal-hero-bg {
+    /* Simplified pink to blue gradient */
+    background: linear-gradient(135deg, #ffb5a7, #79badb);
+    overflow: hidden;
+}
+
+/* 2. Icon Group Positioning */
+.icon-group {
+    position: relative;
+    width: 200px; /* Define size */
+    height: 120px;
+    margin-top: -30px; /* Lift it up slightly */
+}
+
+/* 3. Sun Icon (Simple Circle) */
+.sun-circle {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: #ffc72a; /* Yellow */
+    border-radius: 50%;
+    top: 0;
+    right: 20px;
+    z-index: 10;
+}
+
+/* 4. Cloud Icon (Simple Rounded Rectangle) */
+.cloud-rect {
+    position: absolute;
+    width: 150px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+    border-radius: 30px; 
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+}
